@@ -80,4 +80,5 @@
 #docker.io/library/busybox:1.37.0
 #dinkydocker/dinky-standalone-server:1.2.5-flink1.20
 #apache/kafka:3.9.2
-emqx/emqtt-bench:latest
+#emqx/emqtt-bench:latest
+python:3.11-slim
