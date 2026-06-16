@@ -81,4 +81,5 @@
 #dinkydocker/dinky-standalone-server:1.2.5-flink1.20
 #apache/kafka:3.9.2
 #emqx/emqtt-bench:latest
-python:3.11-slim
+#python:3.11-slim
+apecloud-registry.cn-zhangjiakou.cr.aliyuncs.com/apecloud/jmx-exporter:0.18.0-debian-11-r20
