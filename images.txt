@@ -83,4 +83,6 @@
 #emqx/emqtt-bench:latest
 #python:3.11-slim
 #apecloud-registry.cn-zhangjiakou.cr.aliyuncs.com/apecloud/jmx-exporter:0.18.0-debian-11-r20
-postgres:15
+#postgres:15
+redis:7-alpine
+postgres:15-alpine
