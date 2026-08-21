@@ -82,4 +82,5 @@
 #apache/kafka:3.9.2
 #emqx/emqtt-bench:latest
 #python:3.11-slim
-apecloud-registry.cn-zhangjiakou.cr.aliyuncs.com/apecloud/jmx-exporter:0.18.0-debian-11-r20
+#apecloud-registry.cn-zhangjiakou.cr.aliyuncs.com/apecloud/jmx-exporter:0.18.0-debian-11-r20
+postgres:15
