@@ -86,4 +86,6 @@
 #postgres:15
 #redis:7-alpine
 #postgres:15-alpine
-golang:1.26.1-alpine
+#golang:1.26.1-alpine
+apecloud-registry.cn-zhangjiakou.cr.aliyuncs.com/apecloud/datasafed:0.2.3
+apecloud-registry.cn-zhangjiakou.cr.aliyuncs.com/apecloud/kafkactl:v5.15.0
