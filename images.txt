@@ -89,4 +89,5 @@
 #golang:1.26.1-alpine
 #apecloud-registry.cn-zhangjiakou.cr.aliyuncs.com/apecloud/datasafed:0.2.3
 #apecloud-registry.cn-zhangjiakou.cr.aliyuncs.com/apecloud/kafkactl:v5.15.0
-rancher/local-path-provisioner:v0.0.37
+#rancher/local-path-provisioner:v0.0.37
+flink:1.20.4-scala_2.12-java17
