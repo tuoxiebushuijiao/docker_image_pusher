@@ -91,5 +91,6 @@
 #apecloud-registry.cn-zhangjiakou.cr.aliyuncs.com/apecloud/kafkactl:v5.15.0
 #rancher/local-path-provisioner:v0.0.37
 #flink:1.20.4-scala_2.12-java17
-apecloud-registry.cn-zhangjiakou.cr.aliyuncs.com/apecloud/kafka-exporter:1.6.0-debian-11-r67 
-apecloud-registry.cn-zhangjiakou.cr.aliyuncs.com/apecloud/kafkatools:0.1.0
+#apecloud-registry.cn-zhangjiakou.cr.aliyuncs.com/apecloud/kafka-exporter:1.6.0-debian-11-r67 
+#apecloud-registry.cn-zhangjiakou.cr.aliyuncs.com/apecloud/kafkatools:0.1.0
+cr.yandex/crp9ftr22d26age3hulg/yandex-cloud/csi-s3/csi-node-driver-registrar:v2.16.0
